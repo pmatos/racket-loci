@@ -1,7 +1,7 @@
 #lang racket/base
 ;; ---------------------------------------------------------------------------------------------------
 
-(require "private/locus-local.rkt")
+(require "../private/locus-local.rkt")
 (provide (rename-out
           [locus place]
           [locus/context place/context]
